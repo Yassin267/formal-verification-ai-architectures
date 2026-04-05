@@ -1,0 +1,20 @@
+FINAL COMPARISON — FASHION_MNIST
+================================================================================
+
+MODEL: MLP
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.4488 | Train Acc: 84.76% | Test Acc: 78.70%
+GELU       | Train Loss: 0.4355 | Train Acc: 85.04% | Test Acc: 80.10%
+SILU       | Train Loss: 0.4580 | Train Acc: 84.52% | Test Acc: 81.30%
+
+MODEL: TRANSFORMER_FFN
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.7216 | Train Acc: 73.52% | Test Acc: 70.20%
+GELU       | Train Loss: 0.7407 | Train Acc: 72.74% | Test Acc: 67.60%
+SILU       | Train Loss: 0.7164 | Train Acc: 74.06% | Test Acc: 69.20%
+
+MODEL: TOKEN_MLP
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.5343 | Train Acc: 80.22% | Test Acc: 80.40%
+GELU       | Train Loss: 0.4981 | Train Acc: 81.36% | Test Acc: 81.90%
+SILU       | Train Loss: 0.5200 | Train Acc: 81.04% | Test Acc: 79.30%

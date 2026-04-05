@@ -1,0 +1,10 @@
+CERTIFIED TRAINING RESULTS — FASHION_MNIST
+Epsilon: 0.05
+Epochs: 20
+================================================================================
+MLP                  RELU     | Test: 87.53% | IBP Cert: 61.00% @ eps=0.05
+MLP                  GELU     | Test: 87.92% | IBP Cert: 58.00% @ eps=0.05
+MLP                  SILU     | Test: 87.73% | IBP Cert: 58.00% @ eps=0.05
+TOKEN_MLP            RELU     | Test: 87.22% | IBP Cert: 70.00% @ eps=0.05
+TOKEN_MLP            GELU     | Test: 87.68% | IBP Cert: 58.00% @ eps=0.05
+TOKEN_MLP            SILU     | Test: 87.83% | IBP Cert: 59.00% @ eps=0.05

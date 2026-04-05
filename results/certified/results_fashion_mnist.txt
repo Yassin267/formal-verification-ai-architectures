@@ -1,0 +1,11 @@
+CERTIFIED TRAINING V3 — FASHION_MNIST
+Epsilon: 0.05  |  Epochs: 40
+Epsilon schedule: warmup epochs 5→15
+Kappa decay: epochs 10→35
+================================================================================
+MLP                  RELU     | Test: 88.54% | IBP Cert: 62.00% @ eps=0.05
+MLP                  GELU     | Test: 88.78% | IBP Cert: 59.00% @ eps=0.05
+MLP                  SILU     | Test: 88.53% | IBP Cert: 56.00% @ eps=0.05
+TOKEN_MLP            RELU     | Test: 88.69% | IBP Cert: 68.00% @ eps=0.05
+TOKEN_MLP            GELU     | Test: 89.04% | IBP Cert: 60.00% @ eps=0.05
+TOKEN_MLP            SILU     | Test: 88.84% | IBP Cert: 58.00% @ eps=0.05

@@ -1,0 +1,11 @@
+CERTIFIED TRAINING V3 — MNIST
+Epsilon: 0.1  |  Epochs: 40
+Epsilon schedule: warmup epochs 5→15
+Kappa decay: epochs 10→35
+================================================================================
+MLP                  RELU     | Test: 97.65% | IBP Cert: 66.00% @ eps=0.1
+MLP                  GELU     | Test: 97.90% | IBP Cert: 46.00% @ eps=0.1
+MLP                  SILU     | Test: 97.94% | IBP Cert: 45.00% @ eps=0.1
+TOKEN_MLP            RELU     | Test: 97.89% | IBP Cert: 87.00% @ eps=0.1
+TOKEN_MLP            GELU     | Test: 97.97% | IBP Cert: 56.00% @ eps=0.1
+TOKEN_MLP            SILU     | Test: 98.36% | IBP Cert: 48.00% @ eps=0.1

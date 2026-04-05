@@ -1,0 +1,20 @@
+FINAL COMPARISON — MNIST
+================================================================================
+
+MODEL: MLP
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.1927 | Train Acc: 94.48% | Test Acc: 89.60%
+GELU       | Train Loss: 0.1956 | Train Acc: 94.18% | Test Acc: 90.10%
+SILU       | Train Loss: 0.2254 | Train Acc: 93.70% | Test Acc: 89.40%
+
+MODEL: TRANSFORMER_FFN
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.7102 | Train Acc: 76.06% | Test Acc: 70.30%
+GELU       | Train Loss: 0.7276 | Train Acc: 75.50% | Test Acc: 72.40%
+SILU       | Train Loss: 0.7441 | Train Acc: 75.52% | Test Acc: 70.30%
+
+MODEL: TOKEN_MLP
+--------------------------------------------------------------------------------
+RELU       | Train Loss: 0.2584 | Train Acc: 91.98% | Test Acc: 90.20%
+GELU       | Train Loss: 0.2137 | Train Acc: 93.90% | Test Acc: 91.10%
+SILU       | Train Loss: 0.2299 | Train Acc: 93.28% | Test Acc: 91.40%

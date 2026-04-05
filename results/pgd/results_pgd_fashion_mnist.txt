@@ -1,0 +1,14 @@
+PGD EVALUATION — FASHION_MNIST @ eps=0.05
+Steps=20, Step size=0.0063, Restarts=3
+=====================================================================================
+Model              Act     Std Clean   Std PGD  Cert Clean   Cert PGD
+-------------------------------------------------------------------------------------
+MLP                RELU        81.2%     51.4%       86.0%      75.6%
+MLP                GELU        82.6%     42.8%       85.8%      70.6%
+MLP                SILU        81.6%     42.0%       85.8%      71.4%
+TOKEN_MLP          RELU        81.0%     43.6%       86.6%      75.6%
+TOKEN_MLP          GELU        82.8%     46.6%       83.2%      72.0%
+TOKEN_MLP          SILU        81.0%     47.2%       85.4%      69.6%
+TRANSFORMER_FFN    RELU        71.0%      2.4%       15.0%       8.6%
+TRANSFORMER_FFN    GELU        69.0%      3.6%        9.4%       9.4%
+TRANSFORMER_FFN    SILU        70.0%      2.4%       13.0%      13.0%

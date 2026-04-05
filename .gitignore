@@ -1,0 +1,11 @@
+venv/
+venv_lirpa/
+saved_models/
+saved_models_certified/
+saved_models_pneumonia/
+data/
+alpha-beta-CROWN/
+__pycache__/
+*.pyc
+*.pth
+.DS_Store

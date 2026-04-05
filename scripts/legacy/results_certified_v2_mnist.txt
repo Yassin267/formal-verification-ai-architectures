@@ -1,0 +1,10 @@
+CERTIFIED TRAINING V2 — MNIST
+Epsilon: 0.1  |  Epochs: 40
+Epsilon schedule: warmup from epoch 10 to 30
+================================================================================
+MLP                  RELU     | Test: 97.66% | IBP Cert: 58.00% @ eps=0.1
+MLP                  GELU     | Test: 97.49% | IBP Cert: 45.00% @ eps=0.1
+MLP                  SILU     | Test: 97.46% | IBP Cert: 44.00% @ eps=0.1
+TOKEN_MLP            RELU     | Test: 97.57% | IBP Cert: 76.00% @ eps=0.1
+TOKEN_MLP            GELU     | Test: 97.85% | IBP Cert: 51.00% @ eps=0.1
+TOKEN_MLP            SILU     | Test: 97.73% | IBP Cert: 47.00% @ eps=0.1
